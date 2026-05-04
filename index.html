@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="La description de la page">
+
+    <link rel="icon" type="image/webp" href="./assets/icon.webp">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Permanent+Marker&family=Racing+Sans+One&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./variables.css">
+    <script src="./main.js" defer></script>    
+    <script type="module" src="./template.js"></script>
+
+    <title>Titre</title>    
+</head>
+<body>
+    <div class="container-principal">
+        <!-- LIGHTBOX -->
+        <div id="lightbox">
+            <span id="close">&times;</span>
+            <ui-template id="ui-template"></ui-template>
+        </div>
+        <!-- HEADER -->
+        <header class="header">
+            <h1>UI colors palettes</h1>            
+        </header>
+        <!-- MAIN -->
+        <main class="main">
+            <!-- FILTERS  -->
+            <section class="filter-section">
+                <h2>Filter palettes by style</h2>
+                <div class="filter-control">
+                    <button type="button" class="btn-filter" data-tag="all">All</button>                    
+                    <button type="button" class="btn-filter" data-tag="minimalism">Minimalism</button>
+                    <button type="button" class="btn-filter" data-tag="brutalism">Brutalism</button>
+                    <button type="button" class="btn-filter" data-tag="neo-brutalism">Neo Brutalism</button>
+                    <button type="button" class="btn-filter" data-tag="swiss-style">Swiss Style</button>
+                    <button type="button" class="btn-filter" data-tag="pastel">Pastel</button>
+                    <button type="button" class="btn-filter" data-tag="retro">Retro</button>
+                    <button type="button" class="btn-filter" data-tag="vintage">Vintage</button>
+                    <button type="button" class="btn-filter" data-tag="cyberpunk">Cyberpunk</button>
+                    <button type="button" class="btn-filter" data-tag="organic">Organic</button>
+                    <button type="button" class="btn-filter" data-tag="earthy">Earthy</button>
+                    <button type="button" class="btn-filter" data-tag="luxury">Luxury</button>
+                    <button type="button" class="btn-filter" data-tag="futuristic">Futuristic</button>
+                    <button type="button" class="btn-filter" data-tag="flat-design">Flat Design</button>
+                    <button type="button" class="btn-filter" data-tag="material-design">Material Design</button>
+                </div>
+            </section>
+            <!-- SECTION PALETTES -->
+            <section class="palettes-section">
+                <h2 class="palettes-title">Colors sets</h2>
+                <div class="palettes-container">
+                <!-- LINE 1 -->
+                    <!-- PAL ONE -->
+                    <div id="palOne" data-tags="futuristic, cyberpunk" class="palette-container pal-one">
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#0C3112</div>
+                            </div>                            
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#54C366</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#AAFF00</div>
+                            </div> 
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#AA00FF</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#CCCCFF</div>
+                            </div> 
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#F7F7FF</div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- PAL TWO -->
+                    <div id="palTwo" data-tags="retro, vintage" class="palette-container pal-two">
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#85ACFF</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#4800FF</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#FFFF00</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#FFAA00</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#342300</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#F5F5F5</div>
+                            </div>
+
+                        </div>
+                    </div>
+                    <!-- PAL THREE -->
+                    <div id="palThree" data-tags="organic, earthy" class="palette-container pal-three">
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#A6E394</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#003405</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#D194E3</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#63486B</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#000E02</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#F4FCF2</div>
+                            </div>
+                        </div>                        
+                    </div>
+                <!-- LINE 2 -->
+                    <!-- PAL FOUR -->
+                    <div id="palFour" data-tags="flat-design, material-design" class="palette-container pal-four">
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#FFE5AC</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#4D96FF</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#6BCB77</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#FFD93D</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#151515</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#F0F0F0</div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- PAL FIVE -->
+                    <div id="palFive" data-tags="luxury, vintage" class="palette-container pal-five">
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#F2D1D8</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#D96C8E</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#A62A52</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#4A1A2D</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#1A0B12</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#FFFFFF</div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- PAL SIX -->
+                    <div id="palSix" data-tags="memphis, neo-brutalism" class="palette-container pal-six">
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#FFDE59</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#ADC973</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#6B8E23</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#E7005A</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#FD7A81</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#000304</div>
+                            </div>
+                        </div>
+                    </div>
+                <!-- LINE 3 -->
+                    <!-- PAL SEVEN -->
+                    <div id="palSeven" data-tags="retro, minimalism" class="palette-container pal-seven">
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#FFD166</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#F7A072</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#E07A5F</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#3D405B</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#1A1A2E</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#FFFFFF</div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- PAL EIGHT -->
+                    <div id="palEight" data-tags="cyberpunk, vaporwave" class="palette-container pal-eight">
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#7FFFD4</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#20B2AA</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#006994</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#FFD700</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#1A0B12</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#FFFFFF</div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- PAL NINE -->
+                    <div id="palNine" data-tags="organic, minimalism" class="palette-container pal-nine">
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#FFFACD</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#90EE90</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#2E8B57</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#ADFF2F</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#F6FFE8</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#1A1A1A</div>
+                            </div>
+                        </div>
+                    </div>
+                <!-- LINE 4 -->
+                    <!-- PAL TEN -->
+                    <div id="palTen" data-tags="bauhaus, swiss-style" class="palette-container pal-ten">
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#EE964B</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#F4D35E</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#90BE6D</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#A7D6C6</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#FFF2D9</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#1A1A1A</div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- PAL ELEVEN -->
+                    <div id="palEleven" data-tags="pastel, minimalism" class="palette-container pal-eleven">
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#90EE90</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#87CEEB</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#ADD8E6</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#FAFAD2</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#FFDEAD</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#1A1A1A</div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- PAL TWELVE -->
+                    <div id="palTwelve" data-tags="vintage, earthy" class="palette-container pal-twelve">
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#FF6600</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#CC5500</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#FF9966</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#FFDBAC</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#F2E8CF</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#0F0F0F</div>
+                            </div>
+                        </div>
+                    </div>
+                <!-- LINE 5 -->
+                    <!-- PAL THIRTEEN -->
+                    <div id="palThirteen" data-tags="luxury, swiss-style" class="palette-container pal-thirteen">
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#1A1A1A</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#C5A572</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#E8DCC2</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#8C7851</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#F5EFE6</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#000000</div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- PAL FOURTEEN -->
+                    <div id="palFourteen" data-tags="brutalism, neo-brutalism" class="palette-container pal-fourteen">
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#F59B00</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#00A6FB</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#F5F5F5</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#F9C80E</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#2D2D2D</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#000000</div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- PAL FIFTEEN -->
+                    <div id="palFifteen" data-tags="cyberpunk, flat-design" class="palette-container pal-fifteen">
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#00E5FF</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#0081A7</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#1A1A1A</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#4D4D4D</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#B0BEC5</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#000000</div>
+                            </div>
+                        </div>
+                    </div>
+                <!-- LINE 6 -->
+                    <!-- PAL SIXTEEN -->
+                    <div id="palSixteen" data-tags="material-design, flat-design" class="palette-container pal-sixteen">
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#2962FF</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#00C853</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#FFD600</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#D50000</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#F5F5F5</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#212121</div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- PAL SEVENTEEN -->
+                    <div id="palSeventeen" data-tags="memphis, material-design" class="palette-container pal-seventeen">
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#3498DB</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#2ECC71</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#E74C3C</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#F1C40F</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#ECF0F1</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#2C3E50</div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- PAL EIGHTEEN -->
+                    <div id="palEighteen" data-tags="brutalism, minimalism" class="palette-container pal-eighteen">
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#FF0000</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#000000</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#FFFFFF</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#E0E0E0</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#9E9E9E</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#1A1A1A</div>
+                            </div>
+                        </div>
+                    </div>
+                <!-- LINE 7 -->
+                    <!-- PAL NINETEEN -->
+                    <div id="palNineteen" data-tags="bauhaus, swiss-style" class="palette-container pal-nineteen">
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#FF0000</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#0000FF</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#FFFF00</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#000000</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#FFFFFF</div>
+                            </div>
+                        </div>
+                        <div class="card-palette">
+                            <div class="color-square">
+                                <div class="color-title">#1A1A1A</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="footer">footer</footer>
+    </div>
+</body>
+</html>
