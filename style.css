@@ -79,12 +79,14 @@ body::-webkit-scrollbar-thumb {
 /* SECTION FILTER */
 .filter-container { grid-area: filter-container; }
 .filter-control {
-    padding: 2vh 0;
+    padding: 4vh 0;
     display: flex;
     align-items: center;
     justify-content: space-between;
 }
     .btn-filter {
+        border: 3px solid #000;
+        box-shadow: 4px 4px 0px #000;
         min-width: 5vw;
         font-family: var(--font-color);
         padding: 1vh;
@@ -121,16 +123,20 @@ h2 {
         height: 20vh;
         display: grid;
         grid-template-columns: repeat(3, 1fr);
+        border: 2px solid #000;
+        box-shadow: 4px 4px 0px #000;        
     }
     .palette-container:hover {
         scale: 1.06;
     }
     /* PALETTE CARD */
         .card-palette {
+            border: 3px solid #000;
             display: flex;
             flex-direction: column;
             align-items: center;
             justify-content: center;
+
         }
             .color-title {
                 font-family: var(--font-color);

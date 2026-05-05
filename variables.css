@@ -538,8 +538,8 @@ body#palSixtySeven {
 }
 body#palSixtyEight {
     --c1: #F97F51;
-    --c2: #2C3A47;
-    --c3: #1B9CFC;
+    --c2: #1B9CFC;
+    --c3: #2C3A47;
     --c4: #F8EFBA;
     --c5: #1C1D1C;
     --black: #58B19F;
@@ -553,11 +553,11 @@ body#palSixtyNine {
     --black: #485460;
 }
 body#palSeventy {
-    --c1: #C56CF0;
-    --c2: #1C1D1C;
+    --c1: #FF9F1A;
+    --c2: #C56CF0;
     --c3: #FFB8B8;
     --c4: #FF3838;
-    --c5: #FF9F1A;
+    --c5: #1C1D1C;
     --black: #FFF200;
 }
 body#palSeventyOne {
