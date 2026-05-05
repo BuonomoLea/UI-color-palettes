@@ -6,25 +6,22 @@ body#palOne {
     --c5: #CCCCFF;
     --black: #151515;
 }
-
 body#palTwo {
     --c1: #85ACFF;
     --c2: #4800FF;
-    --c3: #FFFF00;
-    --c4: #FFAA00;
+    --c3: #FFAA00;
+    --c4: #FFFF00;
     --c5: #342300;
     --black: #F5F5F5;
 }
-
 body#palThree {
-    --c1: #A6E394;
-    --c2: #003405;
+    --c1: #003405;
+    --c2: #A6E394;
     --c3: #D194E3;
     --c4: #63486B;
-    --c5: #000E02;
-    --black: #F4FCF2;
+    --c5: #F4FCF2;
+    --black: #000E02;
 }
-
 body#palFour {
     --c1: #FFE5AC;
     --c2: #4D96FF;
@@ -33,7 +30,6 @@ body#palFour {
     --c5: #151515;
     --black: #F0F0F0;
 }
-
 body#palFive {
     --c1: #F2D1D8;
     --c2: #D96C8E;
@@ -42,16 +38,14 @@ body#palFive {
     --c5: #1A0B12;
     --black: #FFFFFF;
 }
-
 body#palSix {
     --c1: #FFDE59;
     --c2: #ADC973;
-    --c3: #6B8E23;
-    --c4: #E7005A;
-    --c5: #FD7A81;
+    --c3: #E7005A;
+    --c4: #FD7A81;
+    --c5: #6B8E23;
     --black: #000304;
 }
-
 body#palSeven {
     --c1: #FFD166;
     --c2: #F7A072;
@@ -60,7 +54,6 @@ body#palSeven {
     --c5: #1A1A2E;
     --black: #FFFFFF;
 }
-
 body#palEight {
     --c1: #7FFFD4;
     --c2: #20B2AA;
@@ -69,16 +62,14 @@ body#palEight {
     --c5: #1A0B12;
     --black: #FFFFFF;
 }
-
 body#palNine {
-    --c1: #FFFACD;
+    --c1: #1A1A1A;
     --c2: #90EE90;
-    --c3: #2E8B57;
+    --c3: #FFFACD;
     --c4: #ADFF2F;
     --c5: #F6FFE8;
-    --black: #1A1A1A;
+    --black: #2E8B57;
 }
-
 body#palTen {
     --c1: #EE964B;
     --c2: #F4D35E;
@@ -87,16 +78,14 @@ body#palTen {
     --c5: #FFF2D9;
     --black: #1A1A1A;
 }
-
 body#palEleven {
-    --c1: #90EE90;
-    --c2: #87CEEB;
-    --c3: #ADD8E6;
-    --c4: #FAFAD2;
-    --c5: #FFDEAD;
-    --black: #1A1A1A;
+    --c1: #87CEEB;
+    --c2: #FAFAD2;
+    --c3: #FFDEAD;
+    --c4: #ADD8E6;
+    --c5: #1A1A1A;
+    --black: #90EE90;
 }
-
 body#palTwelve {
     --c1: #FF6600;
     --c2: #CC5500;
@@ -105,7 +94,6 @@ body#palTwelve {
     --c5: #F2E8CF;
     --black: #0F0F0F;
 }
-
 body#palThirteen {
     --c1: #1A1A1A;
     --c2: #C5A572;
@@ -114,25 +102,22 @@ body#palThirteen {
     --c5: #F5EFE6;
     --black: #000000;
 }
-
 body#palFourteen {
     --c1: #FF3B3F;
     --c2: #00A6FB;
-    --c3: #F5F5F5;
+    --c3: #2D2D2D;
     --c4: #F9C80E;
-    --c5: #2D2D2D;
+    --c5: #F5F5F5;
     --black: #000000;
 }
-
 body#palFifteen {
-    --c1: #00E5FF;
+    --c1: #1A1A1A;
     --c2: #0081A7;
-    --c3: #1A1A1A;
+    --c3: #00E5FF;
     --c4: #4D4D4D;
     --c5: #B0BEC5;
     --black: #000000;
 }
-
 body#palSixteen {
     --c1: #2962FF;
     --c2: #00C853;
@@ -141,7 +126,6 @@ body#palSixteen {
     --c5: #F5F5F5;
     --black: #212121;
 }
-
 body#palSeventeen {
     --c1: #3498DB;
     --c2: #2ECC71;
@@ -150,16 +134,14 @@ body#palSeventeen {
     --c5: #ECF0F1;
     --black: #2C3E50;
 }
-
 body#palEighteen {
     --c1: #FF0000;
     --c2: #000000;
-    --c3: #FFFFFF;
+    --c3: #1A1A1A;
     --c4: #E0E0E0;
     --c5: #9E9E9E;
-    --black: #1A1A1A;
+    --black: #FFFFFF;
 }
-
 body#palNineteen {
     --c1: #FF0000;
     --c2: #0000FF;
@@ -168,3 +150,422 @@ body#palNineteen {
     --c5: #FFFFFF;
     --black: #1A1A1A;
 }
+
+
+body#palTwenty {
+    --c1: #0D0D0B;
+    --c2: #F2FFE9;
+    --c3: #7CFF4F;
+    --c4: #0A1F14;
+    --c5: #145C3A;
+    --black: #00E0C6;
+}
+body#palTwentyOne {
+    --c1: #0F0A06;
+    --c2: #FFF7E3;
+    --c3: #FFD54A;
+    --c4: #1A0F05;
+    --c5: #4A2E12;
+    --black: #FF7A00;
+}
+body#palTwentyTwo {
+    --c1: #FDFBFF;
+    --c2: #1A1620;
+    --c3: #812DFF;
+    --c4: #FF1D7F;
+    --c5: #1AFFA0;
+    --black: #24A0FF;
+}
+body#palTwentyThree {
+    --c1: #00CFFF;
+    --c2: #1A0F12;
+    --c3: #FFB400;
+    --c4: #FF5EB8;
+    --c5: #FFF8E6;
+    --black: #7AFF4A;
+}
+body#palTwentyFour {
+    --c1: #FFF9F4;
+    --c2: #1A1414;
+    --c3: #FF003C;
+    --c4: #FFBF00;
+    --c5: #0088FF;
+    --black: #00FF51;
+}
+body#palTwentyFive {
+    --c1: #E8D7FF;
+    --c2: #FFD9E6;
+    --c3: #C7E3FF;
+    --c4: #CFF7E8;
+    --c5: #1A1620;
+    --black: #FFF9FF;
+}
+body#palTwentySix {
+    --c1: #007B9D;
+    --c2: #1A0F12;
+    --c3: #AE6E00;
+    --c4: #9B009D;
+    --c5: #FFF7E4;
+    --black: #6EC200;
+}
+body#palTwentySeven {
+    --c1: #BEEAFF;
+    --c2: #1A1A17;
+    --c3: #D8BEFF;
+    --c4: #FFC8F0;
+    --c5: #FDFBF6;
+    --black: #FFD7AD;
+}
+body#palTwentyEight {
+    --c1: #FFEA00;
+    --c2: #0D0A0F;
+    --c3: #FF00A8;
+    --c4: #00F0FF;
+    --c5: #FFFDF3;
+    --black: #7AFF00;
+}
+body#palTwentyNine {
+    --c1: #1A0E10;
+    --c2: #FFF8F9;
+    --c3: #FF6B00;
+    --c4: #FF2EC4;
+    --c5: #0022FF;
+    --black: #00A8FF;
+}
+body#palThirty {
+    --c1: #FFE600;
+    --c2: #1A0E10;
+    --c3: #FF2EC4;
+    --c4: #FF6B00;
+    --c5: #FFF8F9;
+    --black: #00A8FF;
+}
+body#palThirtyOne {
+    --c1: #FFE200;
+    --c2: #0A0F0C;
+    --c3: #00FF8C;
+    --c4: #00E0FF;
+    --c5: #F7FFF4;
+    --black: #7B00FF;
+}
+body#palThirtyTwo {
+    --c1: #00FFD1;
+    --c2: #0A0A0C;
+    --c3: #FF005C;
+    --c4: #FF7A00;
+    --c5: #FFF6F0;
+    --black: #006CFF;
+}
+body#palThirtyThree {
+    --c1: #FFE500;
+    --c2: #0C0F0E;
+    --c3: #00FF9C;
+    --c4: #FF007A;
+    --c5: #F8FFF9;
+    --black: #0080FF;
+}
+body#palThirtyFour {
+    --c1: #7B00FF;
+    --c2: #0A0F11;
+    --c3: #00FFE1;
+    --c4: #00A2FF;
+    --c5: #F4FFFD;
+    --black: #FF0099;
+}
+body#palThirtyFive {
+    --c1: #FFE200;
+    --c2: #0F0A0A;
+    --c3: #FF005C;
+    --c4: #FF7A00;
+    --c5: #FFF8F2;
+    --black: #FF4FD1;
+}
+body#palThirtySix {
+    --c1: #FF00A8;
+    --c2: #0A0C12;
+    --c3: #00E0FF;
+    --c4: #00FF8C;
+    --c5: #F6FBFF;
+    --black: #7B00FF;
+}
+body#palThirtySeven {
+    --c1: #FF7A00;
+    --c2: #0A0C12;
+    --c3: #008CFF;
+    --c4: #00C8FF;
+    --c5: #F4FBFF;
+    --black: #FFE200;
+}
+body#palThirtyEight {
+    --c1: #00FFE1;
+    --c2: #0A0712;
+    --c3: #7B00FF;
+    --c4: #C000FF;
+    --c5: #F8F6FF;
+    --black: #FFE600;
+}
+body#palThirtyNine {
+    --c1: #FFB200;
+    --c2: #0A0F0E;
+    --c3: #00C2FF;
+    --c4: #0080FF;
+    --c5: #F6FFF9;
+    --black: #FF6A00;
+}
+body#palForty {
+    --c1: #FFE200;
+    --c2: #0A0C12;
+    --c3: #007BFF;
+    --c4: #00C8FF;
+    --c5: #F4F9FF;
+    --black: #FF007A;
+}
+body#palFortyOne {
+    --c1: #FFE500;
+    --c2: #0F0A11;
+    --c3: #FF2EC4;
+    --c4: #FF6B00;
+    --c5: #FFF6FB;
+    --black: #00E0FF;
+}
+body#palFortyTwo {
+    --c1: #FFE500;
+    --c2: #0F0A0A;
+    --c3: #FF7A00;
+    --c4: #FFB800;
+    --c5: #FFF7EE;
+    --black: #008CFF;
+}
+body#palFortyThree {
+    --c1: #FF7A00;
+    --c2: #0A0D12;
+    --c3: #006CFF;
+    --c4: #00E0FF;
+    --c5: #F4F7FF;
+    --black: #FFE200;
+}
+body#palFortyFour {
+    --c1: #F4A261;
+    --c2: #0A0E0D;
+    --c3: #0077B6;
+    --c4: #00A8E8;
+    --c5: #F6F4EE;
+    --black: #E76F51;
+}
+body#palFortyFive {
+    --c1: #00D4C2;
+    --c2: #0A0C12;
+    --c3: #005F99;
+    --c4: #008CBA;
+    --c5: #F4FAFF;
+    --black: #F2D399;
+}
+body#palFortySix {
+    --c1: #FCECC9;
+    --c2: #0F0A0C;
+    --c3: #FF6F91;
+    --c4: #FFB997;
+    --c5: #FFF7FA;
+    --black: #7BC67E;
+}
+body#palFortySeven {
+    --c1: #E36414;
+    --c2: #0F0A0A;
+    --c3: #FF8C42;
+    --c4: #FFB84C;
+    --c5: #FFF4E6;
+    --black: #006CFF;
+}
+body#palFortyEight {
+    --c1: #FF8A00;
+    --c2: #0A0D12;
+    --c3: #2A4D7A;
+    --c4: #4F7DBF;
+    --c5: #F2F5FA;
+    --black: #FFD500;
+}
+body#palFortyNine {
+    --c1: #FFD978;
+    --c2: #0A0C0E;
+    --c3: #FF8A3D;
+    --c4: #FFB45A;
+    --c5: #FFF4EC;
+    --black: #4FA8FF;
+}
+body#palFifty {
+    --c1: #00D4E6;
+    --c2: #0A0E12;
+    --c3: #A8D8FF;
+    --c4: #4FB8FF;
+    --c5: #F4FBFF;
+    --black: #0077B6;
+}
+body#palFiftyOne {
+    --c1: #F4C27A;
+    --c2: #0A0F0C;
+    --c3: #A8E6C2;
+    --c4: #6BCF9B;
+    --c5: #F6FFF8;
+    --black: #E68A4F;
+}
+body#palFiftyTwo {
+    --c1: #78D4FF;
+    --c2: #0F0A0A;
+    --c3: #47FF3D;
+    --c4: #5CFFA3;
+    --c5: #FFF6E8;
+    --black: #4F55FF;
+}
+body#palFiftyThree {
+    --c1: #FF8A00;
+    --c2: #060607;
+    --c3: #4F7DBF;
+    --c4: #2A4D7A;
+    --c5: #F2F5FA;
+    --black: #FFD500;
+}
+body#palFiftyFour {
+    --c1: #F4C27A;
+    --c2: #0A0E0D;
+    --c3: #7BC9FF;
+    --c4: #00A8E8;
+    --c5: #F4FBFF;
+    --black: #E68A4F;
+}
+body#palFiftyFive {
+    --c1: #4A5A66;
+    --c2: #0A0C0E;
+    --c3: #A8B8C6;
+    --c4: #6F7F8C;
+    --c5: #F2F5F7;
+    --black: #D9A15F;
+}
+body#palFiftySix {
+    --c1: #4FD4FF;
+    --c2: #0A0712;
+    --c3: #A8A0FF;
+    --c4: #6B5BFF;
+    --c5: #F6F4FF;
+    --black: #FFD978;
+}
+body#palFiftySeven {
+    --c1: #FF8A3D;
+    --c2: #0D0D0D;
+    --c3: #8F664B;
+    --c4: #007BFF;
+    --c5: #F4F4F4;
+    --black: #FFD500;
+}
+body#palFiftyEight {
+    --c1: #00C8FF;
+    --c2: #0A0F0E;
+    --c3: #00FFA6;
+    --c4: #00E6C4;
+    --c5: #F4FFF9;
+    --black: #4FA8FF;
+}
+body#palFiftyNine {
+    --c1: #FF9A00;
+    --c2: #0A0C0A;
+    --c3: #FFEA00;
+    --c4: #FFD500;
+    --c5: #FFFCE6;
+    --black: #00C8FF;
+}
+body#palSixty {
+    --c1: #00FFE1;
+    --c2: #0A0712;
+    --c3: #7B5BFF;
+    --c4: #4F8CFF;
+    --c5: #F6F4FF;
+    --black: #A8FFDA;
+}
+body#palSixtyOne {
+    --c1: #7B5BFF;
+    --c2: #0A0F11;
+    --c3: #00FFE1;
+    --c4: #00E6FF;
+    --c5: #F4FFFD;
+    --black: #FF2EC4;
+}
+body#palSixtyTwo {
+    --c1: #4F8CFF;
+    --c2: #0A0E0D;
+    --c3: #00FFB8;
+    --c4: #00E6D4;
+    --c5: #F2FFFA;
+    --black: #C000FF;
+}
+body#palSixtyThree {
+    --c1: #FFC312;
+    --c2: #FDA7DF;
+    --c3: #C4E538;
+    --c4: #12CBC4;
+    --c5: #1C1D1C;
+    --black: #ED4C67;
+}
+body#palSixtyFour {
+    --c1: #A3CB38;
+    --c2: #D980FA;
+    --c3: #F79F1F;
+    --c4: #1289A7;
+    --c5: #1C1D1C;
+    --black: #B53471;
+}
+body#palSixtyFive {
+    --c1: #833471;
+    --c2: #9980FA;
+    --c3: #009432;
+    --c4: #0652DD;
+    --c5: #1C1D1C;
+    --black: #EE5A24;
+}
+body#palSixtySix {
+    --c1: #EA2027;
+    --c2: #5758BB;
+    --c3: #6F1E51;
+    --c4: #006266;
+    --c5: #1C1D1C;
+    --black: #1B1464;
+}
+body#palSixtySeven {
+    --c1: #353B48;
+    --c2: #1C1D1C;
+    --c3: #273C75;
+    --c4: #E84118;
+    --c5: #F5F6FA;
+    --black: #7F8FA6;
+}
+body#palSixtyEight {
+    --c1: #F97F51;
+    --c2: #2C3A47;
+    --c3: #1B9CFC;
+    --c4: #F8EFBA;
+    --c5: #1C1D1C;
+    --black: #58B19F;
+}
+body#palSixtyNine {
+    --c1: #FF5E57;
+    --c2: #1C1D1C;
+    --c3: #FFDD59;
+    --c4: #FFC048;
+    --c5: #D2DAE2;
+    --black: #485460;
+}
+body#palSeventy {
+    --c1: #C56CF0;
+    --c2: #1C1D1C;
+    --c3: #FFB8B8;
+    --c4: #FF3838;
+    --c5: #FF9F1A;
+    --black: #FFF200;
+}
+body#palSeventyOne {
+    --c1: #32FF7E;
+    --c2: #1C1D1C;
+    --c3: #7EFFF5;
+    --c4: #18DCFF;
+    --c5: #7D5FFF;
+    --black: #4B4B4B;
+}
+
